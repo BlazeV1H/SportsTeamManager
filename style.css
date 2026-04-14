@@ -71,7 +71,7 @@ body {
     font-family: var(--font);
     background: var(--surface-0);
     color: var(--text-primary);
-    min-height: 100vh;
+    min-height: 100dvh;
     overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -164,7 +164,7 @@ body::after {
 /* ── Layout Containers ── */
 .view-container {
     width: 100%;
-    min-height: 100vh;
+    min-height: 100dvh;
     position: relative;
     z-index: 1;
 }
@@ -357,7 +357,7 @@ body::after {
     display: grid;
     grid-template-columns: 260px 1fr;
     gap: 0;
-    min-height: calc(100vh - 64px);
+    min-height: calc(100dvh - 64px);
     position: relative;
     z-index: 1;
 }
@@ -367,7 +367,7 @@ body::after {
     border-right: 1px solid var(--border);
     position: sticky;
     top: 64px;
-    height: calc(100vh - 64px);
+    height: calc(100dvh - 64px);
     overflow-y: auto;
 }
 
@@ -1289,6 +1289,8 @@ tr:hover td {
     }
     .login-card {
         padding: 2.5rem 1.5rem;
+        margin: 0 auto;
+        width: calc(100vw - 2rem);
     }
     .toast-container {
         left: 1rem;

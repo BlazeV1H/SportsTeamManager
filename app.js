@@ -1,4 +1,5 @@
 // Main Controller for Futbol Ver v3.5 — Dark Sports Premium
+import './style.css';
 import { state } from './js/state.js';
 import { UI } from './js/ui.js';
 
