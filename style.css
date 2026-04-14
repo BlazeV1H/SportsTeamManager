@@ -43,9 +43,9 @@
     --r-2xl: 24px;
 
     /* Shadows */
-    --shadow-sm: 0 1px 2px rgba(0,0,0,0.3);
-    --shadow-md: 0 4px 12px rgba(0,0,0,0.4);
-    --shadow-lg: 0 12px 40px rgba(0,0,0,0.5);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.5);
     --shadow-glow-green: 0 0 30px rgba(34, 197, 94, 0.15);
     --shadow-glow-gold: 0 0 30px rgba(245, 158, 11, 0.1);
 
@@ -61,7 +61,9 @@
 }
 
 /* ── Reset ── */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -102,64 +104,147 @@ body::after {
     z-index: 0;
 }
 
-[hidden] { display: none !important; }
-.hidden { display: none !important; }
+[hidden] {
+    display: none !important;
+}
+
+.hidden {
+    display: none !important;
+}
 
 /* ── Animations ── */
 @keyframes slideUp {
-    from { opacity: 0; transform: translateY(24px); }
-    to { opacity: 1; transform: translateY(0); }
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 @keyframes slideDown {
-    from { opacity: 0; transform: translateY(-12px); }
-    to { opacity: 1; transform: translateY(0); }
+    from {
+        opacity: 0;
+        transform: translateY(-12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 @keyframes scaleIn {
-    from { opacity: 0; transform: scale(0.92); }
-    to { opacity: 1; transform: scale(1); }
+    from {
+        opacity: 0;
+        transform: scale(0.92);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
 }
 
 @keyframes fadeIn {
-    from { opacity: 0; }
-    to { opacity: 1; }
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
 }
 
 @keyframes pulse {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.7; }
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.7;
+    }
 }
 
 @keyframes shimmer {
-    0% { background-position: -200% 0; }
-    100% { background-position: 200% 0; }
+    0% {
+        background-position: -200% 0;
+    }
+
+    100% {
+        background-position: 200% 0;
+    }
 }
 
 @keyframes toastSlideIn {
-    from { transform: translateX(120%); opacity: 0; }
-    to { transform: translateX(0); opacity: 1; }
+    from {
+        transform: translateX(120%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
 }
 
 @keyframes toastSlideOut {
-    from { transform: translateX(0); opacity: 1; }
-    to { transform: translateX(120%); opacity: 0; }
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateX(120%);
+        opacity: 0;
+    }
 }
 
-.anim-slide-up { animation: slideUp var(--dur-med) var(--ease-spring) both; }
-.anim-scale-in { animation: scaleIn var(--dur-med) var(--ease-spring) both; }
-.anim-fade-in { animation: fadeIn var(--dur-fast) ease both; }
-
-/* Staggered children animation */
-.anim-stagger > * {
+.anim-slide-up {
     animation: slideUp var(--dur-med) var(--ease-spring) both;
 }
-.anim-stagger > *:nth-child(1) { animation-delay: 0s; }
-.anim-stagger > *:nth-child(2) { animation-delay: 0.06s; }
-.anim-stagger > *:nth-child(3) { animation-delay: 0.12s; }
-.anim-stagger > *:nth-child(4) { animation-delay: 0.18s; }
-.anim-stagger > *:nth-child(5) { animation-delay: 0.24s; }
-.anim-stagger > *:nth-child(6) { animation-delay: 0.30s; }
+
+.anim-scale-in {
+    animation: scaleIn var(--dur-med) var(--ease-spring) both;
+}
+
+.anim-fade-in {
+    animation: fadeIn var(--dur-fast) ease both;
+}
+
+/* Staggered children animation */
+.anim-stagger>* {
+    animation: slideUp var(--dur-med) var(--ease-spring) both;
+}
+
+.anim-stagger>*:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.anim-stagger>*:nth-child(2) {
+    animation-delay: 0.06s;
+}
+
+.anim-stagger>*:nth-child(3) {
+    animation-delay: 0.12s;
+}
+
+.anim-stagger>*:nth-child(4) {
+    animation-delay: 0.18s;
+}
+
+.anim-stagger>*:nth-child(5) {
+    animation-delay: 0.24s;
+}
+
+.anim-stagger>*:nth-child(6) {
+    animation-delay: 0.30s;
+}
 
 /* ── Layout Containers ── */
 .view-container {
@@ -566,13 +651,18 @@ body::after {
 .team-card::before {
     content: "";
     position: absolute;
-    top: 0; left: 0; right: 0;
+    top: 0;
+    left: 0;
+    right: 0;
     height: 2px;
     background: linear-gradient(90deg, var(--accent-1), var(--gold));
     opacity: 0;
     transition: opacity var(--dur-fast);
 }
-.team-card:hover::before { opacity: 1; }
+
+.team-card:hover::before {
+    opacity: 1;
+}
 
 .card-top {
     display: flex;
@@ -887,7 +977,8 @@ body::after {
     box-shadow: var(--shadow-glow-green);
 }
 
-.btn-glow { /* login */
+.btn-glow {
+    /* login */
     width: 100%;
     margin-top: 0.5rem;
     padding: 0.95rem;
@@ -1006,7 +1097,6 @@ body::after {
     font-size: 1rem;
     color: var(--text-primary);
     font-family: var(--font);
-    -moz-appearance: textfield;
     outline: none;
 }
 
@@ -1114,7 +1204,6 @@ tr:hover td {
     border: 1px solid var(--border) !important;
     border-radius: var(--r-md) !important;
     font-family: var(--font) !important;
-    -moz-appearance: textfield !important;
     transition: all var(--dur-fast) var(--ease-out);
 }
 
@@ -1246,9 +1335,17 @@ tr:hover td {
     flex-shrink: 0;
 }
 
-.toast-success svg { color: var(--accent-1); }
-.toast-error svg { color: var(--danger); }
-.toast-info svg { color: var(--info); }
+.toast-success svg {
+    color: var(--accent-1);
+}
+
+.toast-error svg {
+    color: var(--danger);
+}
+
+.toast-info svg {
+    color: var(--info);
+}
 
 .toast-msg {
     font-size: 0.85rem;
@@ -1263,9 +1360,11 @@ tr:hover td {
     .dashboard-content {
         grid-template-columns: 1fr;
     }
+
     .sidebar {
         display: none;
     }
+
     .detail-grid {
         grid-template-columns: 1fr;
     }
@@ -1275,27 +1374,34 @@ tr:hover td {
     .grid-2-col {
         grid-template-columns: 1fr;
     }
+
     .top-nav {
         padding: 0 1rem;
     }
+
     .content-area {
         padding: 1.5rem 1rem;
     }
+
     .teams-grid {
         grid-template-columns: 1fr;
     }
+
     .auth-wrapper {
         padding: 1rem;
     }
+
     .login-card {
         padding: 2.5rem 1.5rem;
         margin: 0 auto;
         width: calc(100vw - 2rem);
     }
+
     .toast-container {
         left: 1rem;
         right: 1rem;
     }
+
     .toast {
         min-width: unset;
     }
