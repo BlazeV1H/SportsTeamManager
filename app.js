@@ -1,4 +1,4 @@
-// Main Controller for Futbol Ver — Acta de juego
+// Main Controller for Gestor de Equipos de Fútbol — Acta de juego
 
 const MONTHS = ['ENE', 'FEB', 'MAR', 'ABR', 'MAY', 'JUN', 'JUL', 'AGO', 'SEP', 'OCT', 'NOV', 'DIC'];
 

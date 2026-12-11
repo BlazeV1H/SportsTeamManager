@@ -1,4 +1,4 @@
-// State Management for Futbol Ver — Registro de plantillas
+// State Management for Gestor de Equipos de Fútbol — Registro de plantillas
 
 const STORAGE_KEY = 'futbol_teams_v3_premium';
 

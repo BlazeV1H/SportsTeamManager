@@ -1,7 +1,7 @@
 {
-  "name": "web-preview",
+  "name": "gestor-equipos-futbol",
   "version": "1.0.0",
-  "description": "",
+  "description": "Gestor local de equipos y plantillas de fútbol.",
   "main": "index.js",
   "scripts": {
     "dev": "vite",
