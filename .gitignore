@@ -21,6 +21,5 @@ build/
 *.swo
 
 # Project specific
-Futbol_Ver_Individual.sln
 *.sql
 *.txt
